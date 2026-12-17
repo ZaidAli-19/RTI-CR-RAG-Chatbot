@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/

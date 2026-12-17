@@ -1,0 +1,33 @@
+
+# LLM API
+google-genai
+
+# Embedding API
+voyageai
+
+# Database (MongoDB Atlas)
+pymongo
+
+# Document processing
+pypdf
+requests
+beautifulsoup4
+
+# Retrieval
+rank-bm25
+
+# Frontend
+gradio
+
+# Data processing and evaluation
+pandas
+numpy
+scikit-learn
+matplotlib
+
+# Environment configuration
+python-dotenv
+
+# Experimentation
+jupyter
+ipykernel
